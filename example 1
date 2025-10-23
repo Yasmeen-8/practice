@@ -1,0 +1,165 @@
+Div1                   Div2​​​​​​​         Div3​
+ 
+Specifications:
+ 
+Div1:  text alignment = center, ​margin from top = 20
+           background-image = "background1.jpg", height = 20%,
+​margin for left = 5%, margin for right = 5%.
+ 
+Div2: align = inline, text indentment = 2%, margin from top = 10, border style = solid, border color = black, height = 90%, width = 68%, margin for right = 1%, margin for left = 5%, background color = #d4f1f6.
+ 
+Div3: margin from top = 10, border style = solid, border color = black, height = 90%, width = 20%, margin for left = 0%, background color = #d4f1f6, align = inline, text alignment = center.
+ 
+ 
+ 
+<html>
+<head>
+ <title>Institute with Target</title>
+ 
+<style>
+.tit{
+   text-align: ___;
+​___:20;
+   background-image:___
+​___:20%;
+​margin-left:5%;
+​margin-right:5%;
+​border-style:solid;
+   border-color:black;
+}
+.left{
+  align:___;
+  ___:2%;
+  ___:10;
+  border-style:solid;
+  border-color:black;
+  height:90%;
+  width:68%;
+  margin-right:1%;
+  margin-left:5%;
+  ___:#d4f1f6;
+}
+.mid ul{
+  margin-top:50;
+  margin-bottom:50;
+}
+.mid li{
+  margin-top:20;
+  font-size:20;
+}
+.left h3{
+  text-align:center;
+  font-size:25;
+}
+.tit h1{
+    margin-top:45;
+}
+.mid{
+  margin-top:10;
+  border-style:___;
+  border-color:black;
+  ___:90%;
+  ___:20%;
+  margin-left:0%;
+  ___:#d4f1f6;
+  align:inline;
+  text-align:___;  
+}
+.mainmid{
+ display:flex;
+ height:70%;
+}
+.mid ul {
+ list-style-type: none;
+ margin: 0;
+ padding: 0;
+ margin-top:0;
+ margin-left:10;
+ margin-right:10;
+ /*overflow: hidden;*/
+ background-color: #333333;
+}
+.mid ul li {
+ float: center;
+}
+.mid li a {
+ display: block;
+ color:#fefcfd;
+ text-align: center;
+ padding: 10px;
+ text-decoration: none;
+}
+.mid li a:hover {
+ background-color:#d4f1f6;
+ color:#040404;
+}
+h4{
+ text-decoration:underline;
+ margin-bottom:0px;
+ color:#2809b7;
+ font-style:italic;
+ 
+}
+a{
+color:#900C3F;
+ 
+}
+ 
+a:hover{
+color:#d52210;
+}
+h1{
+color:#d52210;
+}
+ 
+</style>  
+</head>
+<body>
+ 
+<div>
+<div class=tit>
+   <h1> <u>Bahrain Technical School </u></h1>
+</div>
+<div class=mainmid>
+<div class=left>
+​<ol type="A" style="font-size:20"> 
+​<img src="C:\Users\imran.khan\Desktop\WP-Ex\Images\edu.png" height="400" width="300" align="left">​
+​  <li><h4>Infomation Technology: </h4></li>
+​      <p>
+           is responsible for providing technical expertise and advice
+​​​on all information technology issues. As such, it is a cornerstone
+​​​in the Ministry’s mission to establish itself at the forefront of
+​​​technology and technical expertise. Access to correct,
+​​​up-to-date information is critical in fulfilling the multiple needs of sectors and
+​​​Directorates.<br><br>​
+         </p>​​
+​  <li><h4>Financial Technology:</h4></li>
+​        <b style="background-color:#f0e319"><i>Financial Technology</b></i> is designed to equip students with a comprehensive
+​​​knowledge in the digital transformation of financial products, services,
+​​​and operations. In addition, the qualification seeks to provide students
+​​​opportunities to develop their ability to apply that knowledge to market
+​​​needs and trends. Financial Technology <b>(FinTech) programme</b> consists of 8
+​​​semesters, 480 credits, as per <i><b>NQF requirements</b></i>, as a stand-alone degree from
+​​​the first semester, covering a variety of general Business and ICT courses as
+​​​well as courses that relate to the specialization such as blockchain and cryptocurrency.
+           The degree programme is delivered in a <a href="#">student-centered learning environment</a>.
+​  
+​</ol>
+ 
+</div>
+<div class=mid>
+   <br><h2><u> Departments </u></h2>
+   <ul>
+​  <li> <a href="#"> IT </a></li>
+​  <li> <a href="#"> Business Department </a></li>
+​  <li> <a href="#"> FInancial Technology </a></li>
+​  <li> <a href="#"> Maths Department </a></li>
+​  <li> <a href="#"> Engineering Department </a></li>
+​  <li> <a href="#"> Travel Academy </a></li>
+​</ul>
+</div>
+</div>
+</div>
+</body>
+</html>
+ 
