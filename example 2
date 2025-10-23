@@ -1,0 +1,62 @@
+<head>
+<style>
+table,th, td{ 
+   2:________________:center;
+  cellpadding:4;
+  margin-left:25%;
+  font-size:20px;
+  2: ________________:2px solid;
+}
+th{ 
+  2:________________:#e56217;
+}
+</style>
+</head>
+<body>
+<p>
+<table >
+<tr>
+ <td 2: ________________><h3>Time-Table</h3></td>
+</tr>
+<tr>
+ <th> Day & Time </th>
+ <th> Sunday     </th>
+ <th> Monday     </th>
+ <th> Tuesday    </th>
+ <th> Wednesday  </th>
+ <th> Thursday   </th>
+</tr>
+<tr>
+ <td> 08:00 - 9:50     </td>
+ <td 2:________________> Unix Lab   </td>
+ <td 2:________________> Math for CS       </td>
+ <td 2:________________> Python Programming </td>
+</tr>
+<tr>
+ <td> 10:00 - 11:50 </td>
+ <td 2:________________> Group Discussion </td>
+</tr>
+<tr>
+ <td> 12:00 - 01:50 </td>
+ <td 2:________________> Group Discussion </td>
+ <td 2:________________> Python Programming </td>
+ <td > Unix Lab</td>
+</tr>
+<tr>
+  <td> 02:00 - 03:50 </td>
+  <td> Math for CS </td>
+  <td> Python Programming     </td>
+  <td> Computer Systems </td>
+  <td> Prog-2 </td>
+</tr>
+<tr>
+  <td> 04:00 - 5:50 </td>
+  <td> Computer System</td>    
+  <td> Python Programming </td>
+  <td> IS      </td>
+  <td> Unix Lab     </td>
+</tr>
+</table>
+</p>
+
+</body>
